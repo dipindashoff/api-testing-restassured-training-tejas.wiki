@@ -1,0 +1,1 @@
+Refer to the PDF attached /Resources/Rest API Testing using Rest Assured (Old but Detailed).pdf
